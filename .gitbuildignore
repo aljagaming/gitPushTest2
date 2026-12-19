@@ -1,0 +1,38 @@
+# Unity generated (Unity rebuilds these automatically)
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Your build output (it goes to the Gitea release instead)
+Builds/
+
+# IDE and project files (regenerated from the .csproj settings)
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# OS junk
+.DS_Store
+.AppleDouble
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# Crash and temp files
+*.log
+*.tmp
+*~
+sysinfo.txt
+crashlytics-build.properties
